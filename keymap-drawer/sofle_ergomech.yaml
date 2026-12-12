@@ -36,7 +36,7 @@ layers:
   - K
   - L
   - UP ARROW
-  - ''''
+  - {t: '''', h: /}
   - '='
   - Z
   - X
@@ -260,3 +260,73 @@ layers:
   - C
   - D
   - E
+  MIRROR_LAYER:
+  - {t: BACKSPACE, s: DEL}
+  - '0'
+  - '9'
+  - '8'
+  - '7'
+  - '6'
+  - '5'
+  - '4'
+  - '3'
+  - '2'
+  - '1'
+  - {t: ESC, s: '`'}
+  - {t: \, h: '['}
+  - P
+  - O
+  - I
+  - U
+  - Y
+  - T
+  - R
+  - E
+  - W
+  - Q
+  - TAB
+  - {t: '''', h: /}
+  - UP
+  - L
+  - K
+  - J
+  - H
+  - G
+  - F
+  - D
+  - S
+  - A
+  - '-'
+  - LEFT
+  - DOWN
+  - RIGHT
+  - {t: KP COMMA, h: ;, s: Ctl+.}
+  - M
+  - N
+  - B
+  - V
+  - C
+  - X
+  - Z
+  - '='
+  - '&mkp MCLK'
+  - LALT
+  - LCTRL
+  - LSHFT
+  - raise
+  - RET
+  - SPACE
+  - lower
+  - RSHFT
+  - RCTRL
+  - RALT
+  - RET
+  - RIGHT
+  - UP
+  - LEFT
+  - DOWN
+combos:
+- p: [2, 3, 4, 5]
+  k: {t: MIRROR_LAYER, h: toggle}
+- p: [6, 7, 8, 9]
+  k: {t: MIRROR_LAYER, h: toggle}
