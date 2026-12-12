@@ -310,16 +310,16 @@ layers:
   - Z
   - '='
   - '&mkp MCLK'
-  - LALT
-  - LCTRL
-  - LSHFT
+  - RIGHT ALT
+  - RCTRL
+  - RSHFT
   - raise
   - RET
   - SPACE
   - lower
-  - RSHFT
-  - RCTRL
-  - RALT
+  - LSHFT
+  - LCTRL
+  - LEFT ALT
   - RET
   - RIGHT
   - UP
