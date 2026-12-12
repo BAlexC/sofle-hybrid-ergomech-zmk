@@ -51,7 +51,7 @@
         comma_period: comma_period {
             compatible = "zmk,behavior-mod-morph";
             label = "COMMA_PERIOD";
-            bindings = <&kp KP_COMMA>, <&kp LC(PERIOD)>;
+            bindings = <&kp COMMA>, <&kp PERIOD>;
 
             #binding-cells = <0>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
@@ -181,12 +181,12 @@
 
         MIRROR_LAYER {
             bindings = <
-&bck_del                    &kp N0         &kp N9     &kp N8                                     &kp N7  &kp N6   &kp N5     &kp N4     &kp N3     &kp N2     &kp N1        &gresc
-&mt LEFT_BRACKET BACKSLASH  &kp P          &kp O      &kp I                                      &kp U   &kp Y    &kp T      &kp R      &kp E      &kp W      &kp Q         &kp TAB
-&mt SLASH SQT               &kp UP         &kp L      &kp K                                      &kp J   &kp H    &kp G      &kp F      &kp D      &kp S      &kp A         &kp MINUS
-&kp LEFT                    &kp DOWN       &kp RIGHT  &comma_period_semicolon_colon SEMICOLON 0  &kp M   &kp N    &kp B      &kp V      &kp C      &kp X      &kp Z         &kp EQUAL
-&mkp MCLK                   &kp RIGHT_ALT  &kp RCTRL  &kp RSHFT                                  &mo 2   &kp RET  &kp SPACE  &mo 1      &kp LSHFT  &kp LCTRL  &kp LEFT_ALT
-                                                                                                                  &kp RET    &kp RIGHT  &kp UP     &kp LEFT   &kp DOWN
+&kp ENTER                   &kp N0         &kp N9     &kp N8                                     &kp N7  &kp N6    &kp N5     &kp N4     &kp N3     &kp N2     &kp N1        &gresc
+&mt LEFT_BRACKET BACKSLASH  &kp P          &kp O      &kp I                                      &kp U   &kp Y     &kp T      &kp R      &kp E      &kp W      &kp Q         &kp TAB
+&mt SLASH SQT               &kp UP         &kp L      &kp K                                      &kp J   &kp H     &kp G      &kp F      &kp D      &kp S      &kp A         &kp MINUS
+&kp LEFT                    &kp DOWN       &kp RIGHT  &comma_period_semicolon_colon SEMICOLON 0  &kp M   &kp N     &kp B      &kp V      &kp C      &kp X      &kp Z         &kp EQUAL
+&caps_word                  &kp RIGHT_ALT  &kp RCTRL  &kp RSHFT                                  &mo 2   &bck_del  &kp SPACE  &mo 1      &kp LSHFT  &kp LCTRL  &kp LEFT_ALT
+                                                                                                                   &kp RET    &kp RIGHT  &kp UP     &kp LEFT   &kp DOWN
             >;
 
             sensor-bindings = <&mouse_scroll_less>;
