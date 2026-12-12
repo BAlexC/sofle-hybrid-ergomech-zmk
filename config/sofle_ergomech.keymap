@@ -181,12 +181,12 @@
 
         MIRROR_LAYER {
             bindings = <
-&bck_del                    &kp N0    &kp N9     &kp N8                                     &kp N7  &kp N6   &kp N5     &kp N4     &kp N3     &kp N2     &kp N1    &gresc
-&mt LEFT_BRACKET BACKSLASH  &kp P     &kp O      &kp I                                      &kp U   &kp Y    &kp T      &kp R      &kp E      &kp W      &kp Q     &kp TAB
-&mt SLASH SQT               &kp UP    &kp L      &kp K                                      &kp J   &kp H    &kp G      &kp F      &kp D      &kp S      &kp A     &kp MINUS
-&kp LEFT                    &kp DOWN  &kp RIGHT  &comma_period_semicolon_colon SEMICOLON 0  &kp M   &kp N    &kp B      &kp V      &kp C      &kp X      &kp Z     &kp EQUAL
-&mkp MCLK                   &kp LALT  &kp LCTRL  &kp LSHFT                                  &mo 2   &kp RET  &kp SPACE  &mo 1      &kp RSHFT  &kp RCTRL  &kp RALT
-                                                                                                             &kp RET    &kp RIGHT  &kp UP     &kp LEFT   &kp DOWN
+&bck_del                    &kp N0         &kp N9     &kp N8                                     &kp N7  &kp N6   &kp N5     &kp N4     &kp N3     &kp N2     &kp N1        &gresc
+&mt LEFT_BRACKET BACKSLASH  &kp P          &kp O      &kp I                                      &kp U   &kp Y    &kp T      &kp R      &kp E      &kp W      &kp Q         &kp TAB
+&mt SLASH SQT               &kp UP         &kp L      &kp K                                      &kp J   &kp H    &kp G      &kp F      &kp D      &kp S      &kp A         &kp MINUS
+&kp LEFT                    &kp DOWN       &kp RIGHT  &comma_period_semicolon_colon SEMICOLON 0  &kp M   &kp N    &kp B      &kp V      &kp C      &kp X      &kp Z         &kp EQUAL
+&mkp MCLK                   &kp RIGHT_ALT  &kp RCTRL  &kp RSHFT                                  &mo 2   &kp RET  &kp SPACE  &mo 1      &kp LSHFT  &kp LCTRL  &kp LEFT_ALT
+                                                                                                                  &kp RET    &kp RIGHT  &kp UP     &kp LEFT   &kp DOWN
             >;
 
             sensor-bindings = <&mouse_scroll_less>;
