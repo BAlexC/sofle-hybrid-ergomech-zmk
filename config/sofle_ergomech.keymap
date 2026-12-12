@@ -65,6 +65,15 @@
             #binding-cells = <2>;
             tapping-term-ms = <200>;
         };
+
+        mouse_scroll_less: mouse_scroll_less {
+            compatible = "zmk,behavior-sensor-rotate";
+            #sensor-binding-cells = <0>;
+            bindings = <&msc SCRL_UP>, <&msc SCRL_DOWN>;
+
+            tap-ms = <5>;
+            label = "MOUSE_SCROLL_LESS";
+        };
     };
 
     keymap {
@@ -81,15 +90,15 @@
             //               | GUI | ALT  | CTRL | LOWER|  ENTER |  | SPACE | RAISE| CTRL  | ALT   | GUI  |
 
             bindings = <
-&gresc      &kp N1        &kp N2     &kp N3      &kp N4  &kp N5     &kp N6     &kp N7     &kp N8                                &kp N9     &kp N0          &bck_del
-&kp TAB     &kp Q         &kp W      &kp E       &kp R   &kp T      &kp Y      &kp U      &kp I                                 &kp O      &kp P           &mt LEFT_BRACKET BACKSLASH
-&kp MINUS   &kp A         &kp S      &kp D       &kp F   &kp G      &kp H      &kp J      &kp K                                 &kp L      &kp UP_ARROW    &kp SQT
-&kp EQUAL   &kp Z         &kp X      &kp C       &kp V   &kp B      &kp N      &kp M      &comma_period_semicolon_colon SEMI 0  &kp LEFT   &kp DOWN_ARROW  &kp RIGHT
-&kp C_MUTE  &kp LEFT_ALT  &kp LCTRL  &kp LSHIFT  &mo 1   &kp SPACE  &kp RET    &mo 2      &kp RSHIFT                            &kp RCTRL  &kp RIGHT_ALT
-                                                                    &kp ENTER  &kp RIGHT  &kp UP                                &kp LEFT   &kp DOWN
+&gresc     &kp N1        &kp N2     &kp N3      &kp N4  &kp N5     &kp N6     &kp N7     &kp N8                                &kp N9     &kp N0          &bck_del
+&kp TAB    &kp Q         &kp W      &kp E       &kp R   &kp T      &kp Y      &kp U      &kp I                                 &kp O      &kp P           &mt LEFT_BRACKET BACKSLASH
+&kp MINUS  &kp A         &kp S      &kp D       &kp F   &kp G      &kp H      &kp J      &kp K                                 &kp L      &kp UP_ARROW    &kp SQT
+&kp EQUAL  &kp Z         &kp X      &kp C       &kp V   &kp B      &kp N      &kp M      &comma_period_semicolon_colon SEMI 0  &kp LEFT   &kp DOWN_ARROW  &kp RIGHT
+&mkp MCLK  &kp LEFT_ALT  &kp LCTRL  &kp LSHIFT  &mo 1   &kp SPACE  &kp RET    &mo 2      &kp RSHIFT                            &kp RCTRL  &kp RIGHT_ALT
+                                                                   &kp ENTER  &kp RIGHT  &kp UP                                &kp LEFT   &kp DOWN
             >;
 
-            sensor-bindings = <&mousescroll &inc_dec_kp PG_UP PG_DN>;
+            sensor-bindings = <&mouse_scroll_less>, <&inc_dec_kp PG_UP PG_DN>;
         };
 
         lower_layer {
