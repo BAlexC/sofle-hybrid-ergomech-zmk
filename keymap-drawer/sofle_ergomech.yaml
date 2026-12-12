@@ -12,7 +12,7 @@ layers:
   - '8'
   - '9'
   - '0'
-  - {t: BACKSPACE, s: DEL}
+  - ENTER
   - TAB
   - Q
   - W
@@ -49,13 +49,13 @@ layers:
   - LEFT
   - DOWN ARROW
   - RIGHT
-  - '&mkp MCLK'
+  - '&caps_word'
   - LEFT ALT
   - LCTRL
   - LSHIFT
   - lower
   - SPACE
-  - RET
+  - {t: BACKSPACE, s: DEL}
   - raise
   - RSHIFT
   - RCTRL
