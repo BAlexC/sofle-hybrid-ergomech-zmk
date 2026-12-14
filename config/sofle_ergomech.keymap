@@ -214,7 +214,7 @@
                                                                                                             &kp RET    &kp RIGHT  &kp UP     &kp LEFT   &kp DOWN
             >;
 
-            sensor-bindings = <&mouse_scroll_less>;
+            sensor-bindings = <&mousescroll>;
         };
     };
 };
