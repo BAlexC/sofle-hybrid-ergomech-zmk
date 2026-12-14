@@ -36,7 +36,7 @@
             #sensor-binding-cells = <0>;
             bindings = <&msc SCRL_UP>, <&msc SCRL_DOWN>;
 
-            tap-ms = <10>;
+            tap-ms = <20>;
         };
 
         bck_del: bck_del {
@@ -135,7 +135,7 @@
                                                                            &kp ENTER  &kp RIGHT  &kp UP                          &kp LEFT   &kp DOWN
             >;
 
-            sensor-bindings = <&inc_dec_kp A B>, <&inc_dec_kp PG_UP PG_DN>;
+            sensor-bindings = <&mousescroll>, <&inc_dec_kp PG_UP PG_DN>;
         };
 
         lower_layer {
