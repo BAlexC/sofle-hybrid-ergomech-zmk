@@ -274,7 +274,7 @@ path.combo {
 <g transform="translate(812, 157)" class="key keypos-35">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">&#x27;</text>
-<text x="0" y="24" class="key hold">/</text>
+<text x="0" y="24" class="key hold">;</text>
 </g>
 <g transform="translate(28, 213)" class="key keypos-36">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -311,7 +311,7 @@ path.combo {
 <g transform="translate(644, 196)" class="key keypos-44">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">,</text>
-<text x="0" y="24" class="key hold">;</text>
+<text x="0" y="24" class="key hold">/</text>
 <text x="0" y="-24" class="key shifted">.</text>
 </g>
 <g transform="translate(700, 204)" class="key keypos-45">
@@ -330,7 +330,6 @@ path.combo {
 </g>
 <g transform="translate(381, 216)" class="key keypos-48">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap"><tspan style="font-size: 70%">&amp;caps_word</tspan></text>
 </g>
 <g transform="translate(140, 260)" class="key keypos-49">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -344,7 +343,7 @@ path.combo {
 </g>
 <g transform="translate(252, 260)" class="key keypos-51">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">LSHIFT</text>
+<text x="0" y="0" class="key tap"><tspan style="font-size: 64%">&amp;double_ta…</tspan></text>
 </g>
 <g transform="translate(314, 275) rotate(15.0)" class="key keypos-52">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -367,7 +366,7 @@ path.combo {
 </a></g>
 <g transform="translate(588, 260)" class="key keypos-56">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">RSHIFT</text>
+<text x="0" y="0" class="key tap"><tspan style="font-size: 64%">&amp;double_ta…</tspan></text>
 </g>
 <g transform="translate(644, 252)" class="key keypos-57">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -400,20 +399,16 @@ path.combo {
 <text x="0" y="0" class="key tap">DOWN</text>
 </g>
 <g class="combo combopos-0">
-<path d="M224,36 l-65,0" class="combo"/>
-<path d="M224,36 l65,7" class="combo"/>
-<rect rx="6" ry="6" x="210" y="23" width="28" height="26" class="combo"/>
+<rect rx="6" ry="6" x="266" y="28" width="28" height="26" class="combo"/>
 <a href="#MIRROR_LAYER">
-<text x="224" y="36" class="combo tap layer-activator"><tspan style="font-size: 64%">MIRROR_LAY…</tspan></text>
-</a><text x="224" y="47" class="combo hold">toggle</text>
+<text x="280" y="41" class="combo tap layer-activator"><tspan style="font-size: 64%">MIRROR_LAY…</tspan></text>
+</a><text x="280" y="52" class="combo hold">toggle</text>
 </g>
 <g class="combo combopos-1">
-<path d="M616,36 l-65,7" class="combo"/>
-<path d="M616,36 l65,0" class="combo"/>
-<rect rx="6" ry="6" x="602" y="23" width="28" height="26" class="combo"/>
+<rect rx="6" ry="6" x="546" y="28" width="28" height="26" class="combo"/>
 <a href="#MIRROR_LAYER">
-<text x="616" y="36" class="combo tap layer-activator"><tspan style="font-size: 64%">MIRROR_LAY…</tspan></text>
-</a><text x="616" y="47" class="combo hold">toggle</text>
+<text x="560" y="41" class="combo tap layer-activator"><tspan style="font-size: 64%">MIRROR_LAY…</tspan></text>
+</a><text x="560" y="52" class="combo hold">toggle</text>
 </g>
 </g>
 </g>
@@ -676,20 +671,16 @@ path.combo {
 <text x="0" y="0" class="key tap">E</text>
 </g>
 <g class="combo combopos-0">
-<path d="M224,36 l-65,0" class="combo"/>
-<path d="M224,36 l65,7" class="combo"/>
-<rect rx="6" ry="6" x="210" y="23" width="28" height="26" class="combo"/>
+<rect rx="6" ry="6" x="266" y="28" width="28" height="26" class="combo"/>
 <a href="#MIRROR_LAYER">
-<text x="224" y="36" class="combo tap layer-activator"><tspan style="font-size: 64%">MIRROR_LAY…</tspan></text>
-</a><text x="224" y="47" class="combo hold">toggle</text>
+<text x="280" y="41" class="combo tap layer-activator"><tspan style="font-size: 64%">MIRROR_LAY…</tspan></text>
+</a><text x="280" y="52" class="combo hold">toggle</text>
 </g>
 <g class="combo combopos-1">
-<path d="M616,36 l-65,7" class="combo"/>
-<path d="M616,36 l65,0" class="combo"/>
-<rect rx="6" ry="6" x="602" y="23" width="28" height="26" class="combo"/>
+<rect rx="6" ry="6" x="546" y="28" width="28" height="26" class="combo"/>
 <a href="#MIRROR_LAYER">
-<text x="616" y="36" class="combo tap layer-activator"><tspan style="font-size: 64%">MIRROR_LAY…</tspan></text>
-</a><text x="616" y="47" class="combo hold">toggle</text>
+<text x="560" y="41" class="combo tap layer-activator"><tspan style="font-size: 64%">MIRROR_LAY…</tspan></text>
+</a><text x="560" y="52" class="combo hold">toggle</text>
 </g>
 </g>
 </g>
@@ -963,20 +954,16 @@ path.combo {
 <text x="0" y="0" class="key tap">E</text>
 </g>
 <g class="combo combopos-0">
-<path d="M224,36 l-65,0" class="combo"/>
-<path d="M224,36 l65,7" class="combo"/>
-<rect rx="6" ry="6" x="210" y="23" width="28" height="26" class="combo"/>
+<rect rx="6" ry="6" x="266" y="28" width="28" height="26" class="combo"/>
 <a href="#MIRROR_LAYER">
-<text x="224" y="36" class="combo tap layer-activator"><tspan style="font-size: 64%">MIRROR_LAY…</tspan></text>
-</a><text x="224" y="47" class="combo hold">toggle</text>
+<text x="280" y="41" class="combo tap layer-activator"><tspan style="font-size: 64%">MIRROR_LAY…</tspan></text>
+</a><text x="280" y="52" class="combo hold">toggle</text>
 </g>
 <g class="combo combopos-1">
-<path d="M616,36 l-65,7" class="combo"/>
-<path d="M616,36 l65,0" class="combo"/>
-<rect rx="6" ry="6" x="602" y="23" width="28" height="26" class="combo"/>
+<rect rx="6" ry="6" x="546" y="28" width="28" height="26" class="combo"/>
 <a href="#MIRROR_LAYER">
-<text x="616" y="36" class="combo tap layer-activator"><tspan style="font-size: 64%">MIRROR_LAY…</tspan></text>
-</a><text x="616" y="47" class="combo hold">toggle</text>
+<text x="560" y="41" class="combo tap layer-activator"><tspan style="font-size: 64%">MIRROR_LAY…</tspan></text>
+</a><text x="560" y="52" class="combo hold">toggle</text>
 </g>
 </g>
 </g>
@@ -1221,20 +1208,16 @@ path.combo {
 <text x="0" y="0" class="key tap">E</text>
 </g>
 <g class="combo combopos-0">
-<path d="M224,36 l-65,0" class="combo"/>
-<path d="M224,36 l65,7" class="combo"/>
-<rect rx="6" ry="6" x="210" y="23" width="28" height="26" class="combo"/>
+<rect rx="6" ry="6" x="266" y="28" width="28" height="26" class="combo"/>
 <a href="#MIRROR_LAYER">
-<text x="224" y="36" class="combo tap layer-activator"><tspan style="font-size: 64%">MIRROR_LAY…</tspan></text>
-</a><text x="224" y="47" class="combo hold">toggle</text>
+<text x="280" y="41" class="combo tap layer-activator"><tspan style="font-size: 64%">MIRROR_LAY…</tspan></text>
+</a><text x="280" y="52" class="combo hold">toggle</text>
 </g>
 <g class="combo combopos-1">
-<path d="M616,36 l-65,7" class="combo"/>
-<path d="M616,36 l65,0" class="combo"/>
-<rect rx="6" ry="6" x="602" y="23" width="28" height="26" class="combo"/>
+<rect rx="6" ry="6" x="546" y="28" width="28" height="26" class="combo"/>
 <a href="#MIRROR_LAYER">
-<text x="616" y="36" class="combo tap layer-activator"><tspan style="font-size: 64%">MIRROR_LAY…</tspan></text>
-</a><text x="616" y="47" class="combo hold">toggle</text>
+<text x="560" y="41" class="combo tap layer-activator"><tspan style="font-size: 64%">MIRROR_LAY…</tspan></text>
+</a><text x="560" y="52" class="combo hold">toggle</text>
 </g>
 </g>
 </g>
@@ -1510,20 +1493,16 @@ path.combo {
 <text x="0" y="0" class="key tap">DOWN</text>
 </g>
 <g class="combo combopos-0">
-<path d="M224,36 l-65,0" class="combo"/>
-<path d="M224,36 l65,7" class="combo"/>
-<rect rx="6" ry="6" x="210" y="23" width="28" height="26" class="combo"/>
+<rect rx="6" ry="6" x="266" y="28" width="28" height="26" class="combo"/>
 <a href="#MIRROR_LAYER">
-<text x="224" y="36" class="combo tap layer-activator"><tspan style="font-size: 64%">MIRROR_LAY…</tspan></text>
-</a><text x="224" y="47" class="combo hold">toggle</text>
+<text x="280" y="41" class="combo tap layer-activator"><tspan style="font-size: 64%">MIRROR_LAY…</tspan></text>
+</a><text x="280" y="52" class="combo hold">toggle</text>
 </g>
 <g class="combo combopos-1">
-<path d="M616,36 l-65,7" class="combo"/>
-<path d="M616,36 l65,0" class="combo"/>
-<rect rx="6" ry="6" x="602" y="23" width="28" height="26" class="combo"/>
+<rect rx="6" ry="6" x="546" y="28" width="28" height="26" class="combo"/>
 <a href="#MIRROR_LAYER">
-<text x="616" y="36" class="combo tap layer-activator"><tspan style="font-size: 64%">MIRROR_LAY…</tspan></text>
-</a><text x="616" y="47" class="combo hold">toggle</text>
+<text x="560" y="41" class="combo tap layer-activator"><tspan style="font-size: 64%">MIRROR_LAY…</tspan></text>
+</a><text x="560" y="52" class="combo hold">toggle</text>
 </g>
 </g>
 </g>

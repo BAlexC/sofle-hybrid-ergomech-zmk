@@ -36,7 +36,7 @@ layers:
   - K
   - L
   - UP ARROW
-  - {t: '''', h: /}
+  - {t: '''', h: ;}
   - '='
   - Z
   - X
@@ -45,19 +45,19 @@ layers:
   - B
   - N
   - M
-  - {t: ',', h: ;, s: .}
+  - {t: ',', h: /, s: .}
   - LEFT
   - DOWN ARROW
   - RIGHT
-  - '&caps_word'
+  - ''
   - LEFT ALT
   - LCTRL
-  - LSHIFT
+  - '&double_tap_Lshift'
   - lower
   - SPACE
   - {t: BACKSPACE, s: DEL}
   - raise
-  - RSHIFT
+  - '&double_tap_Rshift'
   - RCTRL
   - RIGHT ALT
   - ENTER
@@ -326,7 +326,7 @@ layers:
   - LEFT
   - DOWN
 combos:
-- p: [2, 3, 4, 5]
+- p: [4, 5]
   k: {t: MIRROR_LAYER, h: toggle}
-- p: [6, 7, 8, 9]
+- p: [6, 7]
   k: {t: MIRROR_LAYER, h: toggle}
