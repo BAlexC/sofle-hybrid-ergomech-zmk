@@ -135,7 +135,7 @@
                                                                            &kp ENTER  &kp RIGHT  &kp UP                          &kp LEFT   &kp DOWN
             >;
 
-            sensor-bindings = <&mousescroll>, <&inc_dec_kp PG_UP PG_DN>;
+            sensor-bindings = <&inc_dec_kp A B>, <&inc_dec_kp PG_UP PG_DN>;
         };
 
         lower_layer {
