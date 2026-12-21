@@ -102,12 +102,12 @@
 
         mirror_layer_l {
             bindings = <&tog 4>;
-            key-positions = <28 27>;
+            key-positions = <16 15>;
         };
 
         mirror_layer_r {
             bindings = <&tog 4>;
-            key-positions = <31 32>;
+            key-positions = <20 19>;
         };
     };
 
