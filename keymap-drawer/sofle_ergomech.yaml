@@ -216,7 +216,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - '&mkp LCLK'
-  - '&mmv MOVE_Y(-4000)'
+  - '&mmv (MOVE_Y(-4000))'
   - '&mkp RCLK'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -228,7 +228,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - '&mmv (MOVE_X(-4000))'
-  - '&mmv (MOVE_Y(4000))'
+  - '&mmv MOVE_Y(4000)'
   - '&mmv MOVE_X(4000)'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -326,7 +326,7 @@ layers:
   - LEFT
   - DOWN
 combos:
-- p: [16, 15]
+- p: [39, 40]
   k: {t: mirror, h: toggle}
-- p: [20, 19]
+- p: [44, 43]
   k: {t: mirror, h: toggle}
