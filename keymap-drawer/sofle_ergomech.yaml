@@ -56,7 +56,7 @@ layers:
   - lower
   - SPACE
   - {t: BACKSPACE, s: DEL}
-  - raise
+  - mouse
   - '&double_tap_Rshift'
   - RCTRL
   - RIGHT ALT
@@ -97,9 +97,9 @@ layers:
   - ''
   - ''
   - ''
-  - '&mkp LCLK'
-  - '&mkp MCLK'
-  - '&mkp RCLK'
+  - ''
+  - ''
+  - ''
   - {t: ▽, type: trans}
   - ''
   - ''
@@ -130,56 +130,56 @@ layers:
   - C
   - D
   - E
-  raise:
-  - BT CLR
-  - {t: BT, h: '0'}
-  - {t: BT, h: '1'}
-  - {t: BT, h: '2'}
-  - {t: BT, h: '3'}
-  - {t: BT, h: '4'}
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - '&mkp LCLK'
+  mouse:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - '&mkp MCLK'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '&mkp LCLK'
+  - '&mmv MOVE_UP'
   - '&mkp RCLK'
   - {t: ▽, type: trans}
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '&mmv MOVE_LEFT'
+  - '&mmv MOVE_DOWN'
+  - '&mmv MOVE_RIGHT'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -190,11 +190,11 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - A
-  - B
-  - C
-  - D
-  - E
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   adjust:
   - BT CLR
   - {t: BT, h: '0'}
@@ -260,7 +260,7 @@ layers:
   - C
   - D
   - E
-  MIRROR_LAYER:
+  mirror:
   - ENTER
   - {t: '0', h: ']'}
   - {t: '9', h: '['}
@@ -309,15 +309,15 @@ layers:
   - X
   - Z
   - '='
-  - '&caps_word'
+  - ''
   - RIGHT ALT
   - RCTRL
-  - RSHFT
-  - raise
+  - '&double_tap_Lshift'
+  - mouse
   - {t: BACKSPACE, s: DEL}
   - SPACE
   - lower
-  - LSHFT
+  - '&double_tap_Rshift'
   - LCTRL
   - LEFT ALT
   - RET
@@ -327,6 +327,6 @@ layers:
   - DOWN
 combos:
 - p: [4, 5]
-  k: {t: MIRROR_LAYER, h: toggle}
+  k: {t: mirror, h: toggle}
 - p: [6, 7]
-  k: {t: MIRROR_LAYER, h: toggle}
+  k: {t: mirror, h: toggle}
