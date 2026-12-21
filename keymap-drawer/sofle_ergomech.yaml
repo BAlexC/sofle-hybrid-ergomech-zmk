@@ -227,8 +227,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '&mmv MOVE_X(-1200)'
-  - '&mmv MOVE_Y(-1200)'
+  - '&mmv (MOVE_X(-1200))'
+  - '&mmv (MOVE_Y(-1200))'
   - '&mmv MOVE_X(1200)'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -326,7 +326,7 @@ layers:
   - LEFT
   - DOWN
 combos:
-- p: [4, 5]
+- p: [28, 27]
   k: {t: mirror, h: toggle}
-- p: [6, 7]
+- p: [31, 32]
   k: {t: mirror, h: toggle}
