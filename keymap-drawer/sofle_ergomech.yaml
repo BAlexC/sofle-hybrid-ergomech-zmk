@@ -326,7 +326,7 @@ layers:
   - LEFT
   - DOWN
 combos:
-- p: [28, 27]
+- p: [16, 15]
   k: {t: mirror, h: toggle}
-- p: [31, 32]
+- p: [20, 19]
   k: {t: mirror, h: toggle}
